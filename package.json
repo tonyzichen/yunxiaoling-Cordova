@@ -1,0 +1,48 @@
+{
+  "name": "yunxiaoling-cordova",
+  "displayName": "云小铃",
+  "version": "1.0.0",
+  "description": "基于 Cordova 架构与本地 SQLite 的校园作业管理与智能提醒移动应用",
+  "private": true,
+  "engines": {
+    "node": ">=20.17.0"
+  },
+  "scripts": {
+    "install:frontend": "npm --prefix frontend install",
+    "dev": "npm --prefix frontend run dev:h5",
+    "build:www": "npm --prefix frontend run build:h5 && node scripts/sync-www.mjs",
+    "typecheck": "npm --prefix frontend run typecheck",
+    "test:unit": "node --test scripts/test-services.mjs",
+    "test:e2e": "npm --prefix frontend run test:e2e",
+    "cordova:browser": "npm run build:www && npx cordova run browser",
+    "android:build": "npm run build:www && npx cordova build android",
+    "android:run": "npm run build:www && npx cordova run android"
+  },
+  "dependencies": {
+    "cordova-plugin-camera": "^7.0.0",
+    "cordova-plugin-device": "^2.1.0",
+    "cordova-plugin-network-information": "^3.0.0",
+    "cordova-sqlite-storage": "^6.1.0"
+  },
+  "devDependencies": {
+    "cordova": "12.0.0",
+    "cordova-android": "15.1.0",
+    "cordova-browser": "7.0.0",
+    "cordova-plugin-yunxiaoling": "file:custom-plugins/cordova-plugin-yunxiaoling"
+  },
+  "cordova": {
+    "plugins": {
+      "cordova-sqlite-storage": {},
+      "cordova-plugin-camera": {
+        "ANDROIDX_CORE_VERSION": "1.6.+"
+      },
+      "cordova-plugin-network-information": {},
+      "cordova-plugin-device": {},
+      "cordova-plugin-yunxiaoling": {}
+    },
+    "platforms": [
+      "android",
+      "browser"
+    ]
+  }
+}

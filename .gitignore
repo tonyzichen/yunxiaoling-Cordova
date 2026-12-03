@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Cordova generated platforms & installed plugins (reproducible via package.json & custom-plugins/)
+platforms/
+plugins/
+
+# Frontend build & test artifacts
+frontend/dist/
+frontend/test-results/
+frontend/playwright-report/
+frontend/.tmp-unit-tests/
+.tmp-unit-tests/
+
+# Local env, OS & internal review notes
+.env
+.env.*
+.DS_Store
+*.log
+CODE-FIX-TASKS.md
