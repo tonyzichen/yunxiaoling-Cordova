@@ -1,0 +1,292 @@
+{
+  "easycom": {
+    "autoscan": true,
+    "custom": {
+      "^wd-(.*)": "wot-design-uni/components/wd-$1/wd-$1.vue"
+    }
+  },
+  "pages": [
+    {
+      "path": "pages/home/index",
+      "style": {
+        "navigationBarTitleText": "云小铃",
+        "navigationStyle": "custom",
+        "enablePullDownRefresh": false
+      }
+    },
+    {
+      "path": "pages/assignment/list",
+      "style": {
+        "navigationBarTitleText": "我的作业",
+        "navigationStyle": "custom",
+        "enablePullDownRefresh": false
+      }
+    },
+    {
+      "path": "pages/ai/index",
+      "style": {
+        "navigationBarTitleText": "作业助手",
+        "navigationStyle": "custom",
+        "enablePullDownRefresh": false
+      }
+    },
+    {
+      "path": "pages/course/list",
+      "style": {
+        "navigationBarTitleText": "我的课程",
+        "navigationStyle": "custom",
+        "enablePullDownRefresh": false
+      }
+    },
+    {
+      "path": "pages/profile/index",
+      "style": {
+        "navigationBarTitleText": "我的",
+        "navigationStyle": "custom",
+        "enablePullDownRefresh": false
+      }
+    },
+    {
+      "path": "pages/calendar/index",
+      "style": {
+        "navigationBarTitleText": "作业日历",
+        "navigationStyle": "custom",
+        "enablePullDownRefresh": false
+      }
+    },
+    {
+      "path": "pages/auth/login",
+      "style": {
+        "navigationBarTitleText": "账号登录",
+        "navigationStyle": "custom",
+        "enablePullDownRefresh": false
+      }
+    },
+    {
+      "path": "pages/auth/onboarding",
+      "style": {
+        "navigationBarTitleText": "首次使用与本地存储说明",
+        "navigationStyle": "custom",
+        "enablePullDownRefresh": false
+      }
+    },
+    {
+      "path": "pages/assignment/detail",
+      "style": {
+        "navigationBarTitleText": "作业详情",
+        "navigationStyle": "custom",
+        "enablePullDownRefresh": false
+      }
+    },
+    {
+      "path": "pages/course/detail",
+      "style": {
+        "navigationBarTitleText": "课程详情",
+        "navigationStyle": "custom",
+        "enablePullDownRefresh": false
+      }
+    }
+  ],
+  "subPackages": [
+    {
+      "root": "pages-assignment",
+      "pages": [
+        {
+          "path": "editor",
+          "style": {
+            "navigationBarTitleText": "新增作业",
+            "navigationStyle": "custom",
+            "enablePullDownRefresh": false
+          }
+        },
+        {
+          "path": "complete",
+          "style": {
+            "navigationBarTitleText": "完成确认",
+            "navigationStyle": "custom",
+            "enablePullDownRefresh": false
+          }
+        },
+        {
+          "path": "agenda",
+          "style": {
+            "navigationBarTitleText": "未来七天",
+            "navigationStyle": "custom",
+            "enablePullDownRefresh": false
+          }
+        },
+        {
+          "path": "plan",
+          "style": {
+            "navigationBarTitleText": "智能作业规划",
+            "navigationStyle": "custom",
+            "enablePullDownRefresh": false
+          }
+        },
+        {
+          "path": "study-schedule",
+          "style": {
+            "navigationBarTitleText": "课表与学习时段",
+            "navigationStyle": "custom",
+            "enablePullDownRefresh": false
+          }
+        }
+      ]
+    },
+    {
+      "root": "pages-course",
+      "pages": [
+        {
+          "path": "editor",
+          "style": {
+            "navigationBarTitleText": "创建课程",
+            "navigationStyle": "custom",
+            "enablePullDownRefresh": false
+          }
+        }
+      ]
+    },
+    {
+      "root": "pages-ai",
+      "pages": [
+        {
+          "path": "assistant",
+          "style": {
+            "navigationBarTitleText": "AI助手",
+            "navigationStyle": "custom",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "input",
+          "style": {
+            "navigationBarTitleText": "粘贴通知",
+            "navigationStyle": "custom",
+            "enablePullDownRefresh": false
+          }
+        },
+        {
+          "path": "review",
+          "style": {
+            "navigationBarTitleText": "作业草稿核对",
+            "navigationStyle": "custom",
+            "enablePullDownRefresh": false
+          }
+        },
+        {
+          "path": "chat",
+          "style": {
+            "navigationBarTitleText": "对话记作业",
+            "navigationStyle": "custom",
+            "enablePullDownRefresh": false
+          }
+        },
+        {
+          "path": "query",
+          "style": {
+            "navigationBarTitleText": "作业智能查询",
+            "navigationStyle": "custom",
+            "enablePullDownRefresh": false
+          }
+        },
+        {
+          "path": "planned",
+          "style": {
+            "navigationBarTitleText": "课表导入",
+            "navigationStyle": "custom",
+            "enablePullDownRefresh": false
+          }
+        },
+        {
+          "path": "candidates",
+          "style": {
+            "navigationBarTitleText": "选择作业草稿",
+            "navigationStyle": "custom"
+          }
+        }
+      ]
+    },
+    {
+      "root": "pages-profile",
+      "pages": [
+        {
+          "path": "ai-settings",
+          "style": {
+            "navigationBarTitleText": "AI 模型设置",
+            "navigationStyle": "custom",
+            "enablePullDownRefresh": false
+          }
+        },
+        {
+          "path": "notifications",
+          "style": {
+            "navigationBarTitleText": "消息中心",
+            "navigationStyle": "custom",
+            "enablePullDownRefresh": false
+          }
+        },
+        {
+          "path": "settings",
+          "style": {
+            "navigationBarTitleText": "提醒设置",
+            "navigationStyle": "custom",
+            "enablePullDownRefresh": false
+          }
+        },
+        {
+          "path": "privacy",
+          "style": {
+            "navigationBarTitleText": "隐私与本地数据",
+            "navigationStyle": "custom",
+            "enablePullDownRefresh": false
+          }
+        }
+      ]
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarBackgroundColor": "#eaf5ff",
+    "backgroundColor": "#eaf5ff"
+  },
+  "tabBar": {
+    "custom": true,
+    "color": "#98a5ba",
+    "selectedColor": "#247aff",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "white",
+    "list": [
+      {
+        "pagePath": "pages/home/index",
+        "text": "首页",
+        "iconPath": "static/tabbar/home.png",
+        "selectedIconPath": "static/tabbar/home-selected.png"
+      },
+      {
+        "pagePath": "pages/assignment/list",
+        "text": "作业",
+        "iconPath": "static/tabbar/assignments.png",
+        "selectedIconPath": "static/tabbar/assignments-selected.png"
+      },
+      {
+        "pagePath": "pages/ai/index",
+        "text": "AI助手",
+        "iconPath": "static/tabbar/robot.png",
+        "selectedIconPath": "static/tabbar/robot-selected.png"
+      },
+      {
+        "pagePath": "pages/course/list",
+        "text": "课程",
+        "iconPath": "static/tabbar/courses.png",
+        "selectedIconPath": "static/tabbar/courses-selected.png"
+      },
+      {
+        "pagePath": "pages/profile/index",
+        "text": "我的",
+        "iconPath": "static/tabbar/profile.png",
+        "selectedIconPath": "static/tabbar/profile-selected.png"
+      }
+    ]
+  }
+}

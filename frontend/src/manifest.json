@@ -1,0 +1,17 @@
+{
+  "name": "云小铃",
+  "appid": "edu.ynu.yunxiaoling",
+  "description": "基于 Cordova 与本地 SQLite 的校园作业管理与提醒应用",
+  "versionName": "1.0.0",
+  "versionCode": "100",
+  "transformPx": false,
+  "vueVersion": "3",
+  "h5": {
+    "title": "云小铃",
+    "publicPath": "./",
+    "router": {
+      "mode": "hash",
+      "base": "./"
+    }
+  }
+}
