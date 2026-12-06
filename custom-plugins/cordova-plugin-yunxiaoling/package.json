@@ -1,0 +1,22 @@
+{
+  "name": "cordova-plugin-yunxiaoling",
+  "version": "1.0.0",
+  "description": "云小铃自定义 Cordova 原生插件：Android 系统通知栏定时提醒、导出系统日历、原生语音转文字、系统分享、震动反馈及原生 HTTPS JSON 请求",
+  "cordova": {
+    "id": "cordova-plugin-yunxiaoling",
+    "platforms": [
+      "android",
+      "browser"
+    ]
+  },
+  "keywords": [
+    "ecosystem:cordova",
+    "cordova-android",
+    "cordova-browser",
+    "yunxiaoling",
+    "notification",
+    "calendar",
+    "speech"
+  ],
+  "license": "MIT"
+}

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plugin xmlns="http://apache.org/cordova/ns/plugins/1.0"
+        xmlns:android="http://schemas.android.com/apk/res/android"
+        id="cordova-plugin-yunxiaoling"
+        version="1.0.0">
+    <name>YunXiaoLingNative</name>
+    <description>云小铃自定义原生能力插件：定时系统通知（含开机恢复与精确闹钟）、导出系统日历、Android 原生语音转文字、系统分享与震动、原生 HTTPS 请求</description>
+    <license>MIT</license>
+
+    <engines>
+        <engine name="cordova" version=">=12.0.0" />
+        <engine name="cordova-android" version=">=15.0.0" />
+    </engines>
+
+    <js-module src="www/YunXiaoLingNative.js" name="YunXiaoLingNative">
+        <clobbers target="window.YunXiaoLingNative" />
+    </js-module>
+
+    <platform name="android">
+        <config-file target="res/xml/config.xml" parent="/*">
+            <feature name="YunXiaoLingNative">
+                <param name="android-package" value="edu.ynu.yunxiaoling.plugin.YunXiaoLingPlugin" />
+            </feature>
+        </config-file>
+
+        <config-file target="AndroidManifest.xml" parent="/manifest">
+            <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+            <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+            <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+            <uses-permission android:name="android.permission.VIBRATE" />
+            <uses-permission android:name="android.permission.RECORD_AUDIO" />
+            <uses-permission android:name="android.permission.INTERNET" />
+        </config-file>
+
+        <config-file target="AndroidManifest.xml" parent="/manifest/application">
+            <receiver
+                android:name="edu.ynu.yunxiaoling.plugin.ReminderAlarmReceiver"
+                android:enabled="true"
+                android:exported="false" />
+            <receiver
+                android:name="edu.ynu.yunxiaoling.plugin.BootReceiver"
+                android:enabled="true"
+                android:exported="true">
+                <intent-filter>
+                    <action android:name="android.intent.action.BOOT_COMPLETED" />
+                </intent-filter>
+            </receiver>
+        </config-file>
+
+        <source-file src="src/android/YunXiaoLingPlugin.java" target-dir="src/edu/ynu/yunxiaoling/plugin" />
+        <source-file src="src/android/ReminderAlarmReceiver.java" target-dir="src/edu/ynu/yunxiaoling/plugin" />
+        <source-file src="src/android/ReminderStore.java" target-dir="src/edu/ynu/yunxiaoling/plugin" />
+        <source-file src="src/android/BootReceiver.java" target-dir="src/edu/ynu/yunxiaoling/plugin" />
+    </platform>
+
+    <platform name="browser">
+        <js-module src="src/browser/YunXiaoLingProxy.js" name="YunXiaoLingProxy">
+            <runs />
+        </js-module>
+    </platform>
+</plugin>
