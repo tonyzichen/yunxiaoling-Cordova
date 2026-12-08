@@ -1,0 +1,1 @@
+import{S as n,a9 as a,a8 as e,aw as s,ax as t}from"./index-ClSflzpj.js";function i(n){let i=a();function o(a){i&&i!==a&&n(),i=a}function r(a){"EXPIRED"!==a&&(n(),i="")}return e("session-cleared",r),e("identity-changed",o),s(()=>{t("session-cleared",r),t("identity-changed",o)}),o}function o(a){return a||n()}export{i as b,o as d};

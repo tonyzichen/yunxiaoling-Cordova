@@ -1,0 +1,1 @@
+import{R as s}from"./index-ClSflzpj.js";const t=t=>s("/ai/assignment-extractions",t),a=t=>s("/ai/assistant",t),n=(t,a)=>s("/ai/assistant/confirm",t),i=1e4,e="输入不能超过10000个 Unicode 码点，请分段处理";function r(s){if(s.length<=i)return!1;let t=0;for(const a of s)if(++t>i)return!0;return!1}export{t as a,n as c,r as e,a as s,e as t};

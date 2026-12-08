@@ -1,0 +1,1 @@
+import{d as s,C as a,f as e,w as t,i as n,I as u,J as d,e as i,k as r}from"./index-ClSflzpj.js";const o=s({__name:"index",setup:s=>(a(()=>{u({url:"/pages/home/index",success:()=>d({url:"/pages-ai/assistant"})})}),(s,a)=>{const u=n;return i(),e(u,{class:"muted"},{default:t(()=>[r("正在打开 小助手…")]),_:1})})});export{o as default};

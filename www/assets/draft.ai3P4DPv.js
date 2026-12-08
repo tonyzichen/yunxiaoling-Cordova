@@ -1,0 +1,1 @@
+import{X as a,r as e}from"./index-ClSflzpj.js";import{b as s}from"./draftLifetime.BpuS6tRO.js";const t=a("draft",()=>{const a=e(null),t=e(""),r=e([]),u=e("");return s(()=>{a.value=null,t.value="",r.value=[],u.value=""}),{result:a,sourceImagePath:t,candidates:r,candidateSessionId:u}});export{t as u};
